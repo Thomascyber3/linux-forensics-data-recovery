@@ -111,6 +111,28 @@ The results demonstrate the value of employing multiple forensic recovery techni
 - The results do not independently establish that every carved file was unique or previously deleted.
 - Additional hash verification and file-content validation would strengthen a subsequent investigation.
 
+## Supporting Lab Evidence
+
+The following screenshots were captured during my completed UMGC digital forensics laboratory investigation.
+
+### Evidence 1: File-System Enumeration
+
+Verification of 29 file-system entries using The Sleuth Kit.
+
+![File-System Enumeration](filesystem-enumeration.png)
+
+### Evidence 2: Metadata-Based File Recovery
+
+Verification that the default tsk_recover operation recovered zero files.
+
+![Metadata-Based File Recovery](metadata-recovery.png)
+
+### Evidence 3: Signature-Based File Carving
+
+Verification of 938 JPEG, 125 PNG, and 18 GIF files, totaling 1,081 carved files.
+
+![Foremost File Carving Results](foremost-recovery.png)
+
 ## Professional Application
 
 This project demonstrates practical skills relevant to:
